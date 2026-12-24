@@ -34,6 +34,7 @@ final class MainWindow: NSObject, NSWindowDelegate {
         if window == nil { makeWindow() }
         AirPlayBrowser.shared.start()
         applyMode()
+        AppPresence.willShowWindow()
         NSApp.activate(ignoringOtherApps: true)
         window?.makeKeyAndOrderFront(nil)
     }

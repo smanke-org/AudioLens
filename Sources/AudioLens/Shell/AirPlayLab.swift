@@ -40,6 +40,7 @@ final class AirPlayLab: NSObject {
         window.isReleasedWhenClosed = false
         window.center()
         self.window = window
+        AppPresence.willShowWindow()
         NSApp.activate(ignoringOtherApps: true)
         window.makeKeyAndOrderFront(nil)
     }

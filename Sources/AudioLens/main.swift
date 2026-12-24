@@ -34,6 +34,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     private var pendingURLs: [(url: URL, frontmost: String?)]? = []
 
     func applicationDidFinishLaunching(_ notification: Notification) {
+        AppPresence.followWindows()
         NSApp.mainMenu = makeMainMenu()
         SettingsStore.shared.applyAppearance()
 
